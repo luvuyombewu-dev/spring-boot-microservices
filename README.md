@@ -426,3 +426,15 @@ This project is created for educational and portfolio purposes.
 
 # Screenshot
 
+
+<img width="1343" height="564" alt="spring Eureka" src="https://github.com/user-attachments/assets/e17d4598-55fb-41f5-9a9a-28f502aa0f07" />
+
+
+<img width="1332" height="357" alt="spring Eureka 1" src="https://github.com/user-attachments/assets/7910a3ee-8fa1-47af-9c07-725646440d84" />
+
+<img width="808" height="28" alt="localhost8080_api_users_123" src="https://github.com/user-attachments/assets/74e26064-c7b0-4bed-b5ae-66b58752b556" />
+
+<img width="803" height="31" alt="localhost8080_api_orders_456_user" src="https://github.com/user-attachments/assets/bdea370e-9a7a-4311-9147-3da004fad185" />
+
+
+<img width="672" height="73" alt="FALLBACK" src="https://github.com/user-attachments/assets/2a4a0bbd-49f5-4212-bf6e-257da54733bd" />
